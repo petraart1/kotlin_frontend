@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">crm</string>
+    <string name="api_base_url">http://10.0.2.2:8080/api/v1/</string>
+</resources>
